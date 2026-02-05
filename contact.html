@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Digital House Company</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="header">
+    <div class="container header-row">
+      <div class="logo"><a href="index.html">Digital House Company</a></div>
+
+      <ul class="menu">
+        <li><a href="index.html#webinaires">Webinaires</a></li>
+        <li><a href="index.html#experts">Experts</a></li>
+        <li><a href="index.html#ressources">Ressources</a></li>
+        <li><a href="info.html">Info</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <a class="btn btn-outline" href="index.html#cta">S’inscrire</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="container section" style="padding-top:50px">
+      <p class="small-title">Contact</p>
+      <h1 style="margin:0 0 12px">Entrer en contact</h1>
+
+      <p class="p-muted" style="max-width:70ch">
+        Si vous avez une question concrète ou un besoin précis, le plus simple est de nous écrire.
+        On lit tout, et on répond quand on peut vraiment aider.
+      </p>
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:30px;margin-top:30px">
+        <div>
+          <form action="#" method="post">
+            <div style="margin-bottom:14px">
+              <label style="font-size:13px;color:var(--muted)">Nom</label>
+              <input type="text" required
+                style="width:100%;padding:12px;border-radius:12px;border:1px solid var(--line)">
+            </div>
+
+            <div style="margin-bottom:14px">
+              <label style="font-size:13px;color:var(--muted)">Email</label>
+              <input type="email" required
+                style="width:100%;padding:12px;border-radius:12px;border:1px solid var(--line)">
+            </div>
+
+            <div style="margin-bottom:14px">
+              <label style="font-size:13px;color:var(--muted)">Message</label>
+              <textarea required
+                style="width:100%;min-height:150px;padding:12px;border-radius:12px;border:1px solid var(--line)"></textarea>
+            </div>
+
+            <button class="btn btn-solid" type="submit">Envoyer le message</button>
+          </form>
+        </div>
+
+        <div style="border-radius:14px;overflow:hidden;border:1px solid var(--line)">
+          <iframe
+            src="https://www.google.com/maps?q=Bruxelles&output=embed"
+            width="100%"
+            height="100%"
+            style="min-height:380px;border:0"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+
+      <p class="p-muted" style="margin-top:18px">
+        Basés en Europe. Réponses en général en semaine, durant la journée.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-bottom">
+      <small>© 2010 – 2026 — Digital House Company - Mentions légales</small>
+    </div>
+  </footer>
+</body>
+</html>
